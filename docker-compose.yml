@@ -5,7 +5,9 @@ services:
     environment:
       - tors=15
   ryd-proxy:
-    image: 1337kavin/ryd-proxy:latest
+   build:
+      context: .
+      dockerfile: Dockerfile
     restart: unless-stopped
     depends_on:
       - tor-proxy
