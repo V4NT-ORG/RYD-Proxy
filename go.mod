@@ -1,9 +1,9 @@
 module github.com/TeamPiped/RYD-Proxy/v2
 
-go 1.18
+go 1.22
 
 require (
-	github.com/andybalholm/brotli v1.1.0
+	github.com/andybalholm/brotli v1.2.0
 	github.com/gofiber/fiber/v2 v2.52.9
 )
 
